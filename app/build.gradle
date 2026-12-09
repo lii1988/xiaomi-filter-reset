@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application' version '8.5.2'
+}
+
+android {
+    namespace 'com.example.ndefreader'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.example.ndefreader'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile rootProject.file('AndroidManifest.xml')
+            java.srcDirs = [rootProject.file('src')]
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
